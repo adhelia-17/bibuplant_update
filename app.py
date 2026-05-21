@@ -87,7 +87,9 @@ def logout():
     session.clear()
     return redirect('/login')
 
-
+@app.route('/profil-kami')
+def profilkami(): 
+    return render_template('profil_kami.html')
 
 @app.route('/signup', methods=['GET', 'POST'])
 def signup():

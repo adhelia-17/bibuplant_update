@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <meta name="description" content="BIBUPlant - Platform cerdas berbasis kecerdasan buatan untuk mendeteksi penyakit bibit buah tropis" />
+    <title>BIBUPlant - Profil</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background-color: #f1f0e9;
+        }
+
+        body::-webkit-scrollbar {
+            display: none;
+            width: 0;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 20px 30px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .logo_bibup {
+            width: 115px;
+            height: 115px;
+            flex-shrink: 0;
+            position: relative;
+            top: -4px;
+            left: 10px;
+        }
+
+        .brand-info {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            padding-top: 10px;
+        }
+
+        .brand-name {
+            width: 188px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: "Dangrek-Bold", sans-serif;
+            font-weight: 700;
+            color: #000000;
+            font-size: 25px;
+            letter-spacing: 8px;
+            margin: 0;
+        }
+
+        .brand-tagline {
+            font-family: "Dangrek-Bold", sans-serif;
+            font-weight: 200;
+            color: #000000;
+            font-size: 18px;
+            letter-spacing: 2px;
+            margin: 0;
+        }
+
+        .user-greeting {
+            display: flex;
+            align-items: flex-start;
+            padding-top: 37px;
+        }
+
+        .greeting-text {
+            font-family: "Helvetica", sans-serif;
+            font-weight: 200;
+            color: #000000;
+            font-size: 17px;
+            letter-spacing: 5.6px;
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        .nav-inner {
+            display: inline-flex;
+            align-items: center;
+            background: linear-gradient(90deg, rgba(65, 100, 74, 0.25) 0%, rgba(117, 183, 134, 0.25) 100%);
+            border-radius: 20px;
+            padding: 0 10px;
+            height: 40px;
+        }
+
+        .nav-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        .nav-list a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 40px;
+            font-family: "David Libre", Helvetica, sans-serif;
+            font-weight: 400;
+            color: #000000;
+            font-size: 15px;
+            letter-spacing: 4px;
+            text-decoration: none;
+            transition: font-weight 0.1s ease;
+            padding: 0 24px;
+            white-space: nowrap;
+            outline: none;
+        }
+
+        .nav-list a:hover,
+        .nav-list a:focus {
+            font-weight: 700;
+        }
+
+        .nav-active {
+            font-weight: 700 !important;
+        }
+
+        .main-content {
+            padding: 40px 105px;
+        }
+
+        .section-title {
+            font-family: "David Libre", Helvetica, sans-serif;
+            font-weight: 700;
+            color: #000000;
+            font-size: 28px;
+            letter-spacing: 5.6px;
+            margin: 0 0 20px 0;
+            white-space: nowrap;
+        }
+
+        .profil-developer {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .profil-developer-teks {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .profil-teks {
+            font-family: "Cairo", Helvetica, sans-serif;
+            font-weight: 400;
+            color: #000000;
+            font-size: 16px;
+            text-align: justify;
+            letter-spacing: 1px;
+            line-height: 32px;
+            margin: 0;
+        }
+
+        .profil-developer-foto {
+            flex-shrink: 0;
+            width: 220px;
+        }
+
+        .profil-developer-foto img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .profil-pakar {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .profil-pakar-foto {
+            flex-shrink: 0;
+            width: 220px;
+        }
+
+        .profil-pakar-foto img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .profil-pakar-teks {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .pakar-teks {
+            font-family: "Cairo", Helvetica, sans-serif;
+            font-weight: 400;
+            color: #000000;
+            font-size: 16px;
+            text-align: justify;
+            letter-spacing: 0.51px;
+            line-height: 30px;
+            margin: 0;
+        }
+
+        .dokumen-section {
+            margin-top: 20px;
+        }
+
+        .dokumen-list {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+            justify-content: center;
+        }
+
+        .dokumen-list img {
+            width: 200px;
+            height: auto;
+            object-fit: cover;
+            border-radius: 8px;
+            flex-shrink: 0;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo-container">
+            <img class="logo_bibup" src="../static/gambar/logo_bibup.png" alt="Logo BIBUPlant" />
+            <div class="brand-info">
+                <h1 class="brand-name">BIBUPlant</h1>
+                <p class="brand-tagline">Bibit Sehat, Panen Nikmat!</p>
+            </div>
+        </div>
+        <div class="user-greeting">
+            <span class="greeting-text">Halo Bibup!</span>
+        </div>
+    </header>
+
+    <nav class="navigation" aria-label="Main navigation">
+        <div class="nav-inner">
+            <ul class="nav-list">
+                <li><a id="dashboard-link" href="/dashboard">Dashboard</a></li>
+                <li><a id="diagnosa-link" href="/diagnosa">Diagnosa</a></li>
+                <li><a id="riwayat-link" href="/riwayat">Riwayat</a></li>
+                <li><a id="kami-link" href="/profil-kami" class="nav-active">Kami</a></li>
+                <li><a id="auth-link" href="/login">Masuk</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="main-content">
+
+        <!-- Profil Developer -->
+        <section aria-labelledby="developer-heading">
+            <div class="profil-developer">
+                <div class="profil-developer-teks">
+                    <h2 class="section-title" id="developer-heading">Profil Developer</h2>
+                    <p class="profil-teks">
+                        Website ini dikembangkan oleh Fradia Adhelia Friadiani, mahasiswa Program Studi Informatika Telkom University Purwokerto angkatan 2022, sebagai bagian dari Tugas Akhir.
+                        Sistem ini merupakan implementasi metode Case Based Reasoning untuk membantu proses diagnosis penyakit pada bibit tanaman frutikultura. Dalam pengembangannya, website dibangun menggunakan HTML dan CSS sebagai frontend, Python sebagai backend, serta MySQL sebagai basis data.
+                        Melalui pengembangan sistem ini, diharapkan dapat membantu proses identifikasi penyakit pada bibit tanaman secara lebih efektif dan memberikan kemudahan bagi pengguna dalam memperoleh informasi yang dibutuhkan.
+                    </p>
+                </div>
+                <div class="profil-developer-foto">
+                    <img src="../static/gambar/gambar5.png" alt="Foto Developer" />
+                </div>
+            </div>
+        </section>
+
+        <section aria-labelledby="pakar-heading">
+            <div class="profil-pakar">
+                <div class="profil-pakar-foto">
+                    <img src="../static/gambar/gambar6.png" alt="Foto Pakar" />
+                </div>
+                <div class="profil-pakar-teks">
+                    <h2 class="section-title" id="pakar-heading">Profil Pakar</h2>
+                    <p class="pakar-teks">
+                        Eko Marwanto merupakan pemilik sekaligus pengelola CV Mitra Bibit, sebuah perusahaan di bidang pembibitan tanaman hortikultura yang telah diakui oleh Kementerian Pertanian sejak tahun 2015. Sebelum mengembangkan usahanya di Indonesia, beliau memiliki pengalaman bekerja sebagai karyawan pertanian di Korea Selatan selama kurang lebih lima tahun. Pengalaman tersebut menjadi bekal dalam mengembangkan teknik dan pengetahuan di bidang hortikultura yang kemudian diterapkan dalam usahanya di tanah air.
+                        Beliau juga telah memiliki sertifikat kompetensi sebagai petani benih hortikultura sejak tahun 2015. Berkat dedikasi dan kontribusinya, Eko Marwanto dikenal sebagai pelopor pertanian hortikultura di daerahnya, hingga akhirnya wilayah tersebut resmi ditetapkan sebagai kampung benih hortikultura oleh Kementerian Pertanian pada tahun 2022.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="dokumen-section" aria-labelledby="dokumen-heading">
+            <h2 class="section-title" id="dokumen-heading" style="text-align: center;">Dokumen Terkait</h2>
+            <div class="dokumen-list">
+                <img src="../static/gambar/gambar8.jpeg" alt="Dokumen 1" />
+                <img src="../static/gambar/gambar7.jpg" alt="Dokumen 2" />
+                <img src="../static/gambar/gambar9.jpeg" alt="Dokumen 3" />
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const isLoggedIn = localStorage.getItem('isLoggedIn') === 'true';
+
+            const authLink = document.getElementById('auth-link');
+            const diagnosaLink = document.getElementById('diagnosa-link');
+            const riwayatLink = document.getElementById('riwayat-link');
+
+            if (isLoggedIn) {
+                authLink.textContent = 'Keluar';
+                authLink.href = '/dashboard';
+                authLink.onclick = function () {
+                    logout();
+                    return false;
+                };
+            } else {
+                authLink.textContent = 'Masuk';
+                authLink.href = '/login';
+            }
+
+            if (isLoggedIn) {
+                if (diagnosaLink) diagnosaLink.href = '/diagnosa';
+                if (riwayatLink) riwayatLink.href = '/riwayat';
+            } else {
+                if (diagnosaLink) diagnosaLink.href = '/login';
+                if (riwayatLink) riwayatLink.href = '/login';
+            }
+        });
+
+        function logout() {
+            localStorage.clear();
+            window.location.href = '/dashboard';
+        }
+    </script>
+
+    <script>
+        window.addEventListener("beforeunload", function () {
+            navigator.sendBeacon("/logout");
+        });
+    </script>
+
+</body>
+</html>
